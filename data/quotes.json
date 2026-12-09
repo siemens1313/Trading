@@ -1,195 +1,195 @@
 {
- "ingested_at": "2026-12-08T18:48:22+00:00",
+ "ingested_at": "2026-12-09T18:47:58+00:00",
  "source": "robinhood connector (get_equity_quotes)",
  "quotes": {
   "SPY": {
-   "bid": 723.75,
-   "ask": 723.77,
-   "last": 723.76,
-   "time": "2026-12-08T18:48:09Z",
-   "prev_close": 721.14,
-   "prev_close_date": "2026-12-07",
-   "adj_prev_close": 721.14
+   "bid": 723.23,
+   "ask": 723.24,
+   "last": 723.23,
+   "time": "2026-12-09T18:47:48Z",
+   "prev_close": 724.36,
+   "prev_close_date": "2026-12-08",
+   "adj_prev_close": 724.36
   },
   "QQQ": {
-   "bid": 649.16,
-   "ask": 649.19,
-   "last": 649.2,
-   "time": "2026-12-08T18:48:08Z",
-   "prev_close": 644.16,
-   "prev_close_date": "2026-12-07",
-   "adj_prev_close": 644.16
+   "bid": 651.32,
+   "ask": 651.34,
+   "last": 651.348,
+   "time": "2026-12-09T18:47:47Z",
+   "prev_close": 649.73,
+   "prev_close_date": "2026-12-08",
+   "adj_prev_close": 649.73
   },
   "IWM": {
-   "bid": 270.05,
-   "ask": 270.07,
-   "last": 270.06,
-   "time": "2026-12-08T18:48:08Z",
-   "prev_close": 271.44,
-   "prev_close_date": "2026-12-07",
-   "adj_prev_close": 271.44
+   "bid": 271.49,
+   "ask": 271.51,
+   "last": 271.51,
+   "time": "2026-12-09T18:47:47Z",
+   "prev_close": 270.49,
+   "prev_close_date": "2026-12-08",
+   "adj_prev_close": 270.49
   },
   "EFA": {
-   "bid": 101.33,
-   "ask": 101.34,
-   "last": 101.335,
-   "time": "2026-12-08T18:48:10Z",
-   "prev_close": 101.52,
-   "prev_close_date": "2026-12-07",
-   "adj_prev_close": 101.52
+   "bid": 101.54,
+   "ask": 101.55,
+   "last": 101.545,
+   "time": "2026-12-09T18:47:26Z",
+   "prev_close": 101.55,
+   "prev_close_date": "2026-12-08",
+   "adj_prev_close": 101.55
   },
   "EEM": {
-   "bid": 58.31,
-   "ask": 58.32,
-   "last": 58.315,
-   "time": "2026-12-08T18:48:09Z",
-   "prev_close": 58.03,
-   "prev_close_date": "2026-12-07",
-   "adj_prev_close": 58.03
+   "bid": 58.6,
+   "ask": 58.61,
+   "last": 58.605,
+   "time": "2026-12-09T18:47:45Z",
+   "prev_close": 58.42,
+   "prev_close_date": "2026-12-08",
+   "adj_prev_close": 58.42
   },
   "TLT": {
-   "bid": 80.87,
-   "ask": 80.88,
-   "last": 80.88,
-   "time": "2026-12-08T18:47:49Z",
-   "prev_close": 80.63,
-   "prev_close_date": "2026-12-07",
-   "adj_prev_close": 80.63
+   "bid": 80.93,
+   "ask": 80.94,
+   "last": 80.935,
+   "time": "2026-12-09T18:47:44Z",
+   "prev_close": 80.38,
+   "prev_close_date": "2026-12-08",
+   "adj_prev_close": 80.38
   },
   "IEF": {
-   "bid": 91.08,
-   "ask": 91.09,
-   "last": 91.085,
-   "time": "2026-12-08T18:47:59Z",
-   "prev_close": 90.97,
-   "prev_close_date": "2026-12-07",
-   "adj_prev_close": 90.97
+   "bid": 91.15,
+   "ask": 91.16,
+   "last": 91.1501,
+   "time": "2026-12-09T18:47:36Z",
+   "prev_close": 90.87,
+   "prev_close_date": "2026-12-08",
+   "adj_prev_close": 90.87
   },
   "GLD": {
-   "bid": 345.15,
-   "ask": 345.17,
-   "last": 345.17,
-   "time": "2026-12-08T18:48:08Z",
-   "prev_close": 346.38,
-   "prev_close_date": "2026-12-07",
-   "adj_prev_close": 346.38
+   "bid": 346.46,
+   "ask": 346.48,
+   "last": 346.47,
+   "time": "2026-12-09T18:47:47Z",
+   "prev_close": 344.61,
+   "prev_close_date": "2026-12-08",
+   "adj_prev_close": 344.61
   },
   "DBC": {
-   "bid": 29.49,
-   "ask": 29.5,
-   "last": 29.49,
-   "time": "2026-12-08T18:47:48Z",
-   "prev_close": 29.43,
-   "prev_close_date": "2026-12-07",
-   "adj_prev_close": 29.43
+   "bid": 29.63,
+   "ask": 29.64,
+   "last": 29.63,
+   "time": "2026-12-09T18:47:34Z",
+   "prev_close": 29.54,
+   "prev_close_date": "2026-12-08",
+   "adj_prev_close": 29.54
   },
   "VNQ": {
    "bid": 95.7,
-   "ask": 95.71,
-   "last": 95.71,
-   "time": "2026-12-08T18:48:07Z",
-   "prev_close": 96.25,
-   "prev_close_date": "2026-12-07",
-   "adj_prev_close": 96.25
+   "ask": 95.72,
+   "last": 95.715,
+   "time": "2026-12-09T18:47:13Z",
+   "prev_close": 95.93,
+   "prev_close_date": "2026-12-08",
+   "adj_prev_close": 95.93
   },
   "XLK": {
-   "bid": 159.26,
-   "ask": 159.27,
-   "last": 159.27,
-   "time": "2026-12-08T18:48:10Z",
-   "prev_close": 157.23,
-   "prev_close_date": "2026-12-07",
-   "adj_prev_close": 157.23
+   "bid": 159.96,
+   "ask": 159.97,
+   "last": 159.96,
+   "time": "2026-12-09T18:47:45Z",
+   "prev_close": 159.55,
+   "prev_close_date": "2026-12-08",
+   "adj_prev_close": 159.55
   },
   "XLF": {
-   "bid": 56.14,
-   "ask": 56.15,
-   "last": 56.145,
-   "time": "2026-12-08T18:48:01Z",
-   "prev_close": 56.25,
-   "prev_close_date": "2026-12-07",
-   "adj_prev_close": 56.25
+   "bid": 56.33,
+   "ask": 56.34,
+   "last": 56.335,
+   "time": "2026-12-09T18:47:48Z",
+   "prev_close": 56.37,
+   "prev_close_date": "2026-12-08",
+   "adj_prev_close": 56.37
   },
   "XLE": {
-   "bid": 62.63,
-   "ask": 62.64,
-   "last": 62.635,
-   "time": "2026-12-08T18:48:09Z",
-   "prev_close": 62.49,
-   "prev_close_date": "2026-12-07",
-   "adj_prev_close": 62.49
+   "bid": 62.65,
+   "ask": 62.66,
+   "last": 62.655,
+   "time": "2026-12-09T18:47:45Z",
+   "prev_close": 62.66,
+   "prev_close_date": "2026-12-08",
+   "adj_prev_close": 62.66
   },
   "XLV": {
-   "bid": 185.49,
-   "ask": 185.5,
-   "last": 185.48,
-   "time": "2026-12-08T18:48:04Z",
-   "prev_close": 185.34,
-   "prev_close_date": "2026-12-07",
-   "adj_prev_close": 185.34
+   "bid": 184.15,
+   "ask": 184.17,
+   "last": 184.165,
+   "time": "2026-12-09T18:47:48Z",
+   "prev_close": 185.1,
+   "prev_close_date": "2026-12-08",
+   "adj_prev_close": 185.1
   },
   "XLY": {
-   "bid": 116.84,
-   "ask": 116.85,
-   "last": 116.8507,
-   "time": "2026-12-08T18:48:07Z",
-   "prev_close": 117.33,
-   "prev_close_date": "2026-12-07",
-   "adj_prev_close": 117.33
+   "bid": 116.91,
+   "ask": 116.92,
+   "last": 116.925,
+   "time": "2026-12-09T18:47:41Z",
+   "prev_close": 117.19,
+   "prev_close_date": "2026-12-08",
+   "adj_prev_close": 117.19
   },
   "XLP": {
-   "bid": 92.04,
-   "ask": 92.05,
-   "last": 92.045,
-   "time": "2026-12-08T18:48:08Z",
-   "prev_close": 92.45,
-   "prev_close_date": "2026-12-07",
-   "adj_prev_close": 92.45
+   "bid": 90.85,
+   "ask": 90.86,
+   "last": 90.86,
+   "time": "2026-12-09T18:47:45Z",
+   "prev_close": 91.98,
+   "prev_close_date": "2026-12-08",
+   "adj_prev_close": 91.98
   },
   "XLI": {
-   "bid": 166.17,
-   "ask": 166.19,
-   "last": 166.175,
-   "time": "2026-12-08T18:48:05Z",
-   "prev_close": 166.91,
-   "prev_close_date": "2026-12-07",
-   "adj_prev_close": 166.91
+   "bid": 168.1,
+   "ask": 168.11,
+   "last": 168.1,
+   "time": "2026-12-09T18:47:48Z",
+   "prev_close": 166.77,
+   "prev_close_date": "2026-12-08",
+   "adj_prev_close": 166.77
   },
   "XLB": {
-   "bid": 51.09,
-   "ask": 51.1,
-   "last": 51.095,
-   "time": "2026-12-08T18:48:10Z",
-   "prev_close": 51.72,
-   "prev_close_date": "2026-12-07",
-   "adj_prev_close": 51.72
+   "bid": 51.48,
+   "ask": 51.49,
+   "last": 51.485,
+   "time": "2026-12-09T18:47:25Z",
+   "prev_close": 51.13,
+   "prev_close_date": "2026-12-08",
+   "adj_prev_close": 51.13
   },
   "XLU": {
-   "bid": 43.7,
-   "ask": 43.71,
-   "last": 43.705,
-   "time": "2026-12-08T18:48:10Z",
-   "prev_close": 44.16,
-   "prev_close_date": "2026-12-07",
-   "adj_prev_close": 44.16
+   "bid": 43.5,
+   "ask": 43.51,
+   "last": 43.51,
+   "time": "2026-12-09T18:47:42Z",
+   "prev_close": 43.72,
+   "prev_close_date": "2026-12-08",
+   "adj_prev_close": 43.72
   },
   "XLRE": {
-   "bid": 43.99,
-   "ask": 44.0,
-   "last": 43.9958,
-   "time": "2026-12-08T18:48:10Z",
-   "prev_close": 44.19,
-   "prev_close_date": "2026-12-07",
-   "adj_prev_close": 44.19
+   "bid": 43.96,
+   "ask": 43.97,
+   "last": 43.96,
+   "time": "2026-12-09T18:47:46Z",
+   "prev_close": 44.07,
+   "prev_close_date": "2026-12-08",
+   "adj_prev_close": 44.07
   },
   "XLC": {
-   "bid": 111.88,
-   "ask": 111.89,
-   "last": 111.87,
-   "time": "2026-12-08T18:48:01Z",
-   "prev_close": 109.91,
-   "prev_close_date": "2026-12-07",
-   "adj_prev_close": 109.91
+   "bid": 111.2,
+   "ask": 111.21,
+   "last": 111.2,
+   "time": "2026-12-09T18:47:49Z",
+   "prev_close": 111.77,
+   "prev_close_date": "2026-12-08",
+   "adj_prev_close": 111.77
   }
  }
 }
