@@ -1,10 +1,10 @@
 {
-  "last_rebalance_key": "2026-12-10",
-  "last_rebalance_at": "2026-12-10T13:47:58-05:00",
+  "last_rebalance_key": "2026-12-11",
+  "last_rebalance_at": "2026-12-11T13:47:52-05:00",
   "peak_equity": 102063.46831332466,
   "halted": false,
   "halted_reason": "",
-  "day_key": "2026-12-10",
-  "day_start_equity": 99001.56983385993,
-  "last_equity": 97110.72664328112
+  "day_key": "2026-12-11",
+  "day_start_equity": 97110.72664328112,
+  "last_equity": 96376.30405294064
 }
